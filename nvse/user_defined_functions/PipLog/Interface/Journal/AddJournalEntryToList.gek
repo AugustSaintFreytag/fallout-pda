@@ -72,7 +72,7 @@ begin function { array_var aJournalEntry, short iIndex }
 	let sTilePropertyPath := Sv_Construct "%z/EntryDelete/user0" sTileInnerPath
 	SetUIFloatAlt ($sTilePropertyPath) iIndex
 
-	PrintC "Added journal entry with id '%z' to list at index %g." sJournalEntryId iIndex
+	; PrintC "Added journal entry with id '%z' to list at index %g." sJournalEntryId iIndex
 
 	; Clean-Up
 
